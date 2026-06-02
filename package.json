@@ -1,0 +1,14 @@
+{
+  "name": "wx-location-service",
+  "version": "1.0.0",
+  "description": "微信定位服务 for 307C报警器",
+  "main": "api/index.js",
+  "scripts": {
+    "start": "node api/index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "crypto": "^1.0.1",
+    "axios": "^1.6.0"
+  }
+}
